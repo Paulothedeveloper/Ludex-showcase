@@ -1,8 +1,8 @@
-# Ludex — Launcher retro multi-emulador
+# Ludex: Launcher retro multi-emulador
 
 ![status](https://img.shields.io/badge/status-À_VENDA-brightgreen) &nbsp; por **Paulo Adriel** · [Paulocodex](https://paulocodex.com)
 
-Ludex transforma sua coleção retro numa central linda estilo console moderno: capas, organização por plataforma e um clique pra jogar em qualquer emulador. Um launcher só pra tudo — Windows e Android. Compra única, licença pra até 3 dispositivos.
+Ludex transforma sua coleção retro numa central linda estilo console moderno: capas, organização por plataforma e um clique pra jogar em qualquer emulador. Um launcher só pra tudo, no Windows e no Android. Compra única, licença pra até 3 dispositivos.
 
 ## O que faz
 
@@ -15,7 +15,7 @@ Ludex transforma sua coleção retro numa central linda estilo console moderno: 
 
 ## Status
 
-**À venda** — disponível e com suporte ativo.
+**À venda:** disponível e com suporte ativo.
 
 ## Saiba mais
 
