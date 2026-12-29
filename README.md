@@ -1,28 +1,49 @@
-# Ludex: Launcher retro multi-emulador
+<div align="center">
 
-![status](https://img.shields.io/badge/status-À_VENDA-brightgreen) &nbsp; por **Paulo Adriel** · [Paulocodex](https://paulocodex.com)
+<img src="assets/icone.png" alt="Ludex" width="96" />
 
-Ludex transforma sua coleção retro numa central linda estilo console moderno: capas, organização por plataforma e um clique pra jogar em qualquer emulador. Um launcher só pra tudo, no Windows e no Android. Compra única, licença pra até 3 dispositivos.
+# Ludex
 
-## O que faz
+**Sua coleção de jogos antigos numa estante só**
 
-- Multi-emulador num launcher só
-- Capas e organização automática
-- Windows + Android
-- Interface estilo console moderno
-- Licença pra 3 dispositivos
-- Atualizações vitalícias
+[Conhecer](https://paulocodex.com/ludex) · [Comprar, R$ 120](https://pay-engine.paulothedeveloper.workers.dev/checkout.html?product=ludex) · [Baixar o instalador](https://github.com/Paulothedeveloper/ludex-app/releases/latest)
 
-## Status
+<img src="assets/tela-1200.webp" alt="Tela do Ludex com a estante de jogos em grade, a busca e a barra de consoles; as capas estão borradas" width="880" />
 
-**À venda:** disponível e com suporte ativo.
+</div>
 
-## Saiba mais
+O Ludex organiza os seus jogos por console, mostra a capa e abre cada um no emulador certo com um clique.
 
-- **Página do projeto:** https://paulocodex.com/p/ludex
-- **Acessar / comprar:** https://paulocodex.com/comprar?product=ludex
+_Tela real. Capas e marcas dos jogos foram borradas porque pertencem aos seus donos._
 
----
-_Este repositório é apenas a **apresentação pública** do projeto. O código-fonte é fechado e não é distribuído aqui._
+| | |
+|---|---|
+| **O que é** | Estante para a sua coleção de jogos antigos. |
+| **O que faz** | Organiza por console, mostra a capa e abre no emulador certo. |
+| **Para que serve** | Jogar com um clique, sem configurar vários programas. |
+| **Situação** | À venda |
 
-Contato: contato@paulocodex.com
+## Funções
+
+- **Organizar:** Aponte as pastas da sua coleção. Os jogos aparecem separados por console, com favoritos e recentes.
+- **Abrir:** Escolha o jogo e o Ludex chama o emulador certo, com a tela na proporção original.
+- **Ajustar:** Ligue o filtro de TV de tubo e regule o desempenho de cada emulador.
+- **Usar no sofá:** Navegue pela estante inteira com o controle.
+
+## Requisitos
+
+Windows 10 ou 11 de 64 bits.
+
+## Dúvidas
+
+**O Ludex vem com jogos?**  
+Não. Ele organiza a coleção que você já tem. Use apenas jogos que são seus.
+
+**Pago todo mês?**  
+Não. Você paga uma vez e a chave vale em até 3 aparelhos.
+
+## Contato
+
+contato@paulocodex.com
+
+Esta é a página de apresentação. O código do produto é fechado. Veja os outros projetos em [paulocodex.com/projetos](https://paulocodex.com/projetos).
