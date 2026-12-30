@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://paulothedeveloper.github.io/ludex-app/"><img src="assets/banner-motion.gif" alt="Ludex: Seus jogos antigos numa estante" width="880" /></a>
+<a href="https://paulothedeveloper.github.io/Ludex-showcase/"><img src="assets/banner-motion.gif" alt="Ludex: Seus jogos antigos numa estante" width="880" /></a>
 
-**[Ver a vitrine animada](https://paulothedeveloper.github.io/ludex-app/)**
+**[Ver a vitrine animada](https://paulothedeveloper.github.io/Ludex-showcase/)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Sua coleção de jogos antigos numa estante só**
 
-[Conhecer](https://paulocodex.com/ludex) · [Comprar, R$ 120](https://pay-engine.paulothedeveloper.workers.dev/checkout.html?product=ludex) · [Baixar o instalador](https://github.com/Paulothedeveloper/ludex-app/releases/latest)
+[Conhecer](https://paulocodex.com/ludex) · [Comprar, R$ 120](https://pay-engine.paulothedeveloper.workers.dev/checkout.html?product=ludex) · [Baixar o instalador](https://github.com/Paulothedeveloper/Ludex-showcase/releases/latest)
 
 <img src="assets/tela-1200.webp" alt="Tela do Ludex com a estante de jogos em grade, a busca e a barra de consoles; as capas estão borradas" width="880" />
 
