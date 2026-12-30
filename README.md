@@ -1,5 +1,13 @@
 <div align="center">
 
+<a href="https://paulothedeveloper.github.io/ludex-app/"><img src="assets/banner-motion.gif" alt="Ludex: Seus jogos antigos numa estante" width="880" /></a>
+
+**[Ver a vitrine animada](https://paulothedeveloper.github.io/ludex-app/)**
+
+</div>
+
+<div align="center">
+
 <img src="assets/icone.png" alt="Ludex" width="96" />
 
 # Ludex
